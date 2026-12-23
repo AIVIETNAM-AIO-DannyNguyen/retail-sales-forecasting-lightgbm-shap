@@ -42,9 +42,6 @@ right-skew in daily revenue.
 ```text
 retail-sales-forecasting-lightgbm-shap/
 ├── data/
-│   ├── raw/                 # local input files; ignored by Git
-│   ├── processed/           # regenerated clean/features files; ignored by Git
-│   └── README.md
 ├── notebooks/
 │   └── 01_retail_sales_forecasting.ipynb
 ├── src/retail_forecasting/
@@ -55,7 +52,6 @@ retail-sales-forecasting-lightgbm-shap/
 │   ├── explain.py
 │   └── pipeline.py
 ├── artifacts/               # generated metrics/predictions; ignored by Git
-├── reports/figures/
 ├── run_pipeline.py
 ├── requirements.txt
 └── README.md
